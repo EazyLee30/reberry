@@ -21,7 +21,7 @@
 
 ## 发布源
 
-`reberry` 仓库保留网站源文件 `site/`，实际 `https://eazylee.xyz/reberry/` 由 `EazyLee30/eazylee30.github.io` 的 `reberry/` 发布。修改后应同步该目录，并确认 GitHub Pages 工作流完成。不能只推送源仓库就宣称线上页面已更新。
+`reberry` 仓库保留网站源文件 `site/`，实际 `https://eazylee.si/reberry/` 由 `EazyLee30/eazylee30.github.io` 的 `reberry/` 发布。修改后应同步该目录，并确认 GitHub Pages 工作流完成。不能只推送源仓库就宣称线上页面已更新。
 
 
 - `share-square-v2.png`：600 × 600 方形字标，作为 Open Graph 与 image_src 图片，适应微信方形缩略图；X 继续使用横版封面。

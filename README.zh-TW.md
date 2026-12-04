@@ -15,7 +15,7 @@
 
 一臺 BlackBerry Classic / Q20 的恢復手記：從乾淨刷機，到 root、SSH，再到 Android 設置終於越過進度條。這裏留下 Windows 與 Mac 上實際做過的操作、失敗的線索與可交給下一位 agent 的經驗。
 
-[閱讀雜誌版博客 →](https://eazylee.xyz/reberry/zh-TW/) · [恢復全流程：刷機 → SSH → Android → BerryCore → Term49](docs/recovery-flow.md) · [複用 skill](skills/blackberry-bb10-recovery/SKILL.md)
+[閱讀雜誌版博客 →](https://eazylee.si/reberry/zh-TW/) · [恢復全流程：刷機 → SSH → Android → BerryCore → Term49](docs/recovery-flow.md) · [複用 skill](skills/blackberry-bb10-recovery/SKILL.md)
 
 ## v3 資源來源
 
@@ -65,7 +65,7 @@
 完成後記錄實際結果與未解決問題；如果是 Mac，只記錄真正執行過的 Mac 操作，不照搬 Windows 成功結論。
 ```
 
-博客語言：[English](https://eazylee.xyz/reberry/) · [簡體中文](https://eazylee.xyz/reberry/zh-CN/) · [繁體中文](https://eazylee.xyz/reberry/zh-TW/)。
+博客語言：[English](https://eazylee.si/reberry/) · [簡體中文](https://eazylee.si/reberry/zh-CN/) · [繁體中文](https://eazylee.si/reberry/zh-TW/)。
 
 把倉庫中的 `skills/blackberry-bb10-recovery` 文件夾複製到你所用 agent 的技能目錄即可；Codex 通常使用 `~/.codex/skills/`。也可以直接讓 agent 閱讀文件，無須安裝。
 

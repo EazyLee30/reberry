@@ -15,7 +15,7 @@
 
 Field notes from restoring one BlackBerry Classic / Q20: a clean firmware baseline, root, independent SSH, and an Android Settings app that finally passed its loading screen. Practical observations from Windows, with a reusable agent skill and actual Mac SSH and BerryCore observations.
 
-[Read the journal →](https://eazylee.xyz/reberry/) · [Full recovery flow (Chinese)](docs/recovery-flow.md) · [Reusable skill](skills/blackberry-bb10-recovery/SKILL.md)
+[Read the journal →](https://eazylee.si/reberry/) · [Full recovery flow (Chinese)](docs/recovery-flow.md) · [Reusable skill](skills/blackberry-bb10-recovery/SKILL.md)
 
 ## v3 resources
 
@@ -78,7 +78,7 @@ Start with the [full recovery flow](docs/recovery-flow.md): firmware and root �
 
 The [reusable skill](skills/blackberry-bb10-recovery/SKILL.md) and [password SSH reference](skills/blackberry-bb10-recovery/references/password-ssh.md) support this record. [Credits and sources](docs/credits.md) preserve the upstream attribution.
 
-The journal is available in [English](https://eazylee.xyz/reberry/), [简体中文](https://eazylee.xyz/reberry/zh-CN/) and [繁體中文](https://eazylee.xyz/reberry/zh-TW/). Technical source notes retain their stated language; an agent can translate them as needed.
+The journal is available in [English](https://eazylee.si/reberry/), [简体中文](https://eazylee.si/reberry/zh-CN/) and [繁體中文](https://eazylee.si/reberry/zh-TW/). Technical source notes retain their stated language; an agent can translate them as needed.
 
 ## Privacy and scope
 
